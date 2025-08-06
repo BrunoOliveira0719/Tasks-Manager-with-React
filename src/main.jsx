@@ -5,6 +5,7 @@ import DetailsTask from './pages/DetailsTask.jsx'
 import UpdateTasK from './pages/UpdateTask.jsx'
 import './index.css'
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import ImportancePage from './pages/ImportancePage.jsx'
 
 const router = createBrowserRouter([
 {
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
 {
   path: "/update_task",
   element: <UpdateTasK />
+},
+{
+  path: "/importance_task_manager",
+  element: <ImportancePage />
 }
 ]);
 
