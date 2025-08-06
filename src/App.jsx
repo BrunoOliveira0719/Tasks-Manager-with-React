@@ -3,6 +3,7 @@ import CreateTasks from "./components/CreateTasks";
 import Tasks from "./components/Tasks";
 import { v4 } from "uuid";
 import TitleMain from "./components/TitleMain";
+import { Link } from "react-router-dom";
 
 function App() {
   const [tasks, setTasks] = useState(JSON.parse(localStorage.getItem("tasks")) || []);
@@ -48,6 +49,7 @@ function App() {
   return <div className="w-screen h-screen bg-slate-700 flex justify-center p-6">
     <div className="w-[35%] space-y-4">
       <TitleMain>Tasks Manager</TitleMain>
+      <TitleMain><Link to="/importance_task_manager">Importance Task Manager</Link></TitleMain>
       <CreateTasks onCreateTaskSubmit={onCreateTaskSubmit}/>
       <Tasks tasks={tasks} onTaskCheck={onTaskCheck} onDeleteTaskClick={onDeleteTaskClick}/>
     </div>
